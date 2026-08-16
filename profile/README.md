@@ -82,6 +82,47 @@ GitHub Classroom (nombre 2027-1, org 2026-1) se usa para *nacer* el repo privado
 
 ---
 
+## 0. Paso 0 — antes de la primera clase
+
+Esto es **preparación**, no la práctica 1. Si lo saltas, la primera hora se te va en pip y en clonar el repo equivocado. No implementes el lab; llega pudiendo hablar.
+
+### Checklist (hazlo en este orden)
+
+1. **Cuenta de GitHub del semestre.** Una sola. El roster liga `@login` ↔ cuenta UNAM. Si cambias de usuario a mitad, pierdes el repo.
+2. **Acepta el Classroom** (un link, un assignment). Autoriza GitHub Classroom. Nace `UNAM-FI-MINERIADATOS-2026-1/mineria-datos-<tu-login>`, privado. Si no te nació el repo, no seguiste: escribe al ayudante **antes** de clase, no en el salón.
+3. **Clona el tuyo**, no el template del profe:
+
+```bash
+git clone git@github.com:UNAM-FI-MINERIADATOS-2026-1/mineria-datos-TUUSER.git
+cd mineria-datos-TUUSER
+```
+
+Si no tienes SSH, configura una llave o usa HTTPS. `git push` tiene que funcionar **hoy**, no el día de la primera entrega.
+
+4. **Python 3.11+, Git, editor.** Crea un venv y comprueba que la máquina vive:
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+pip install -e ".[dev]"
+make test
+```
+
+Verde = listo. Rojo = problema de setup (lo arreglas ahora). No instales Docker/Spark/MinIO todavía: eso es para labs posteriores. El temario pide **16 GB de RAM** a partir del volumen de `energia`; si tu laptop no llega, avísale al ayudante **antes** de la semana 3.
+
+5. **Lee cómo se entrega** (este README §4 y el [README del template](https://github.com/UNAM-FI-MINERIADATOS-2026-1/mineria-datos) §1). La regla de oro: trabajas en una **rama** de **tu** repo → PR a **tu** `main` → **Reviewers → @NoSoyRo**. Un PR en draft solo corre pytest. Pedir review a un compañero no entrega.
+6. **Lee el [capítulo 1 del ebook](https://eda2-ebook-509314519015.us-central1.run.app/mesh/capitulo/fundamentos)** (Del dato al valor). Prioridad: Metrópoli, los 8 dominios, y la historia warehouse → lake → lakehouse → mesh. No hace falta Catalyst ni Delta el día 1.
+7. **Abre** [`practicas/01-fundamentos/`](https://github.com/UNAM-FI-MINERIADATOS-2026-1/mineria-datos/tree/master/practicas/01-fundamentos) y el `defensa.md` vacío. Eso lo llenas **después** de la primera clase, con lo que se rompió en el pizarrón.
+
+### Listo para el salón si…
+
+- `make test` te corrió en **tu** clone.
+- Sabes que no vas a hacer fork del template.
+- En 30 segundos, con tus palabras: **minería ≠ ingeniería ≠ análisis**, y **por qué un lago central deja de escalar** (el cuello es organizacional antes que técnico).
+
+Si no puedes decir eso, reléete el cap. 1. Si `make test` no corre, no es minería: es setup.
+
+---
+
 ## 3. Día 1 del alumno (inscripción)
 
 1. Entra al link de invitación que manda el profesor (Classroom → assignment único).
