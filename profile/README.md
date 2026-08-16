@@ -88,9 +88,10 @@ Esto es **preparación**, no la práctica 1. Si lo saltas, la primera hora se te
 
 ### Checklist (hazlo en este orden)
 
-1. **Cuenta de GitHub del semestre.** Una sola. El roster liga `@login` ↔ cuenta UNAM. Si cambias de usuario a mitad, pierdes el repo.
-2. **Acepta el Classroom** (un link, un assignment). Autoriza GitHub Classroom. Nace `UNAM-FI-MINERIADATOS-2026-1/mineria-datos-<tu-login>`, privado. Si no te nació el repo, no seguiste: escribe al ayudante **antes** de clase, no en el salón.
-3. **Clona el tuyo**, no el template del profe:
+1. **Google Classroom — lo primero.** [classroom.google.com](https://classroom.google.com) → Unirse a clase → código **`4gsp6ovk`**. Ahí están avisos, calendario y la lista oficial del grupo. Sin esto el profe no puede sincronizar el roster con GitHub.
+2. **Cuenta de GitHub del semestre.** Una sola. El roster liga Google Classroom ↔ `@login`. Si cambias de usuario a mitad, pierdes el repo.
+3. **GitHub Classroom — después**, cuando el profe sincronice y mande **un** link. Autoriza GitHub Classroom. Nace `UNAM-FI-MINERIADATOS-2026-1/mineria-datos-<tu-login>`, privado. Si no te nació el repo, no seguiste: escribe al ayudante **antes** de clase, no en el salón.
+4. **Clona el tuyo**, no el template del profe:
 
 ```bash
 git clone git@github.com:UNAM-FI-MINERIADATOS-2026-1/mineria-datos-TUUSER.git
@@ -99,7 +100,7 @@ cd mineria-datos-TUUSER
 
 Si no tienes SSH, configura una llave o usa HTTPS. `git push` tiene que funcionar **hoy**, no el día de la primera entrega.
 
-4. **Python 3.11+, Git, editor.** Crea un venv y comprueba que la máquina vive:
+5. **Python 3.11+, Git, editor.** Crea un venv y comprueba que la máquina vive:
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
@@ -109,9 +110,9 @@ make test
 
 Verde = listo. Rojo = problema de setup (lo arreglas ahora). No instales Docker/Spark/MinIO todavía: eso es para labs posteriores. El temario pide **16 GB de RAM** a partir del volumen de `energia`; si tu laptop no llega, avísale al ayudante **antes** de la semana 3.
 
-5. **Lee cómo se entrega** (este README §4 y el [README del template](https://github.com/UNAM-FI-MINERIADATOS-2026-1/mineria-datos) §1). La regla de oro: trabajas en una **rama** de **tu** repo → PR a **tu** `main` → **Reviewers → @NoSoyRo**. Un PR en draft solo corre pytest. Pedir review a un compañero no entrega.
-6. **Lee el [capítulo 1 del ebook](https://eda2-ebook-509314519015.us-central1.run.app/mesh/capitulo/fundamentos)** (Del dato al valor). Prioridad: Metrópoli, los 8 dominios, y la historia warehouse → lake → lakehouse → mesh. No hace falta Catalyst ni Delta el día 1.
-7. **Abre** [`practicas/01-fundamentos/`](https://github.com/UNAM-FI-MINERIADATOS-2026-1/mineria-datos/tree/master/practicas/01-fundamentos) y el `defensa.md` vacío. Eso lo llenas **después** de la primera clase, con lo que se rompió en el pizarrón.
+6. **Lee cómo se entrega** (este README §4 y el [README del template](https://github.com/UNAM-FI-MINERIADATOS-2026-1/mineria-datos) §1). La regla de oro: trabajas en una **rama** de **tu** repo → PR a **tu** `main` → **Reviewers → @NoSoyRo**. Un PR en draft solo corre pytest. Pedir review a un compañero no entrega.
+7. **Lee el [capítulo 1 del ebook](https://eda2-ebook-509314519015.us-central1.run.app/mesh/capitulo/fundamentos)** (Del dato al valor). Prioridad: Metrópoli, los 8 dominios, y la historia warehouse → lake → lakehouse → mesh. No hace falta Catalyst ni Delta el día 1.
+8. **Abre** [`practicas/01-fundamentos/`](https://github.com/UNAM-FI-MINERIADATOS-2026-1/mineria-datos/tree/master/practicas/01-fundamentos) y el `defensa.md` vacío. Eso lo llenas **después** de la primera clase, con lo que se rompió en el pizarrón.
 
 ### Listo para el salón si…
 
@@ -125,8 +126,8 @@ Si no puedes decir eso, reléete el cap. 1. Si `make test` no corre, no es miner
 
 ## 3. Día 1 del alumno (inscripción)
 
-1. Entra al link de invitación que manda el profesor (Classroom → assignment único).
-2. Autoriza GitHub Classroom y acepta. Nace `UNAM-FI-MINERIADATOS-2026-1/mineria-datos-<tu-login>`.
+1. Ya estás en Google Classroom (`4gsp6ovk`). Si no, únete **antes** de pedir el repo.
+2. Entra al link de GitHub Classroom que manda el profesor (un assignment). Autoriza y acepta. Nace `UNAM-FI-MINERIADATOS-2026-1/mineria-datos-<tu-login>`.
 3. Clona **ese** repo, no el template:
 
 ```bash
@@ -415,10 +416,12 @@ Detalle de salón: [`PROFESOR.md`](https://github.com/UNAM-FI-MINERIADATOS-2026-
 
 ### Antes del día 1
 
-1. Marca `mineria-datos` como **template**.
-2. Org → Settings → Secrets → Actions: `XAI_API_KEY`, acceso **all repositories** (o todos los privados). Sin esto los agentes no corren.
-3. Classroom → **un** assignment individual → starter = ese template → un link.
-4. No metas `PROFESOR.md` en un zip para alumnos; ya está en el repo, que lo ignoren.
+1. Manda el código de **Google Classroom `4gsp6ovk`**. Eso es el paso 0 del alumno.
+2. Cuando ya hay gente en Google: GitHub Classroom → Students / Settings → conectar Google Classroom / **Import roster**. El CLI no hace esto.
+3. Marca `mineria-datos` como **template**.
+4. Org → Settings → Secrets → Actions: `XAI_API_KEY`, acceso **all repositories** (o todos los privados). Sin esto los agentes no corren.
+5. GitHub Classroom → **un** assignment individual → starter = ese template → un link.
+6. No metas `PROFESOR.md` en un zip para alumnos; ya está en el repo, que lo ignoren.
 
 ### Cómo nace el roster
 
